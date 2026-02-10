@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/led_red_32x32.png</file>
+        <file>icons/led_green_32x32.png</file>
+        <file>icons/led_black_32x32.png</file>
+        <file>icons/led_yellow_32x32.png</file>
+        <file>icons/arrowYellow.png</file>
+        <file>icons/arrowBlue.png</file>
+        <file>icons/arrowGreen.png</file>
+        <file>icons/arrowRed.png</file>
+        <file>icons/arrowGray.png</file>
+        <file>icons/arrowGray1.png</file>
+        <file>icons/arrowGray2.png</file>
+        <file>icons/arrowGray3.png</file>
+        <file>icons/arrowGray4.png</file>
+        <file>icons/settings.png</file>
+        <file>icons/start.png</file>
+        <file>icons/stop.png</file>
+        <file>icons/ok.png</file>
+        <file>icons/warning.png</file>
+        <file>icons/info.png</file>
+    </qresource>
+</RCC>
