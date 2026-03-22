@@ -15,6 +15,7 @@ class LogWindow : public QDialog
 public:
     explicit LogWindow(QWidget *parent = nullptr);
     ~LogWindow();
+    bool isRuning();
 
 public slots:
     void resiveData(qreal data[]);
@@ -26,23 +27,20 @@ private slots:
 
     void on_l_fileSelectButton_clicked();
 
-    void on_l_inaCheckAll_stateChanged(int arg1);
-
-    void on_l_fxCheckAll_stateChanged(int arg1);
-
     void on_l_buttonBox_accepted();
-
-    void on_pushButton_clicked();
 
     void on_l_buttonBox_rejected();
 
-    void on_radioButton_toggled(bool checked);
-
     void on_l_rateComboBox_activated(int index);
+
+    void on_l_CheckAll_checkStateChanged(const Qt::CheckState &arg1);
+
+    void on_l_fileRemovePushButton_clicked();
 
 signals:
     void logReady(bool ready);
     void logFlash();
+    void logCounter(int counter, int time);
 
 private:
     Ui::LogWindow *ui;
@@ -54,9 +52,9 @@ private:
     bool ready;
     bool logItem[7];
     bool running;
-    bool comma;
     int  timeStep;
     int  timeRate;
+    int  counter;
 };
 
 #endif // LOGWINDOW_H

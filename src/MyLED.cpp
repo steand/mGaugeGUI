@@ -17,13 +17,14 @@ MyLED::~MyLED()
 
 void MyLED::setColor(Color color, bool status)
 {
+    if (blinkTimer->isActive()) blinkTimer->stop();
     this->myColor = color;
     setStatus(status);
 }
 
 void MyLED::setStatus(bool onoff)
 {
-    if (blinkTimer->isActive()) blinkTimer->stop();
+
     if (onoff) {
         setPixmap(ledColor[myColor]);
         status=true;
@@ -45,7 +46,8 @@ void MyLED::setBlink(qint64 millis)
 {
     setStatus(true);
     // QTimer *timer = new QTimer(this);
-    blinkTimer->start(millis);
+    blinkTimer->setInterval(millis);
+    blinkTimer->start();
 }
 
 

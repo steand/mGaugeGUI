@@ -2,12 +2,15 @@
 <ui version="4.0">
  <class>MainWindow</class>
  <widget class="QMainWindow" name="MainWindow">
+  <property name="enabled">
+   <bool>true</bool>
+  </property>
   <property name="geometry">
    <rect>
     <x>0</x>
     <y>0</y>
     <width>1400</width>
-    <height>713</height>
+    <height>758</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -20,11 +23,11 @@
       <x>30</x>
       <y>10</y>
       <width>291</width>
-      <height>241</height>
+      <height>211</height>
      </rect>
     </property>
     <property name="title">
-     <string>INA219</string>
+     <string>INA219-channel 0</string>
     </property>
     <property name="alignment">
      <set>Qt::AlignmentFlag::AlignCenter</set>
@@ -34,8 +37,8 @@
       <rect>
        <x>10</x>
        <y>20</y>
-       <width>231</width>
-       <height>61</height>
+       <width>221</width>
+       <height>51</height>
       </rect>
      </property>
      <property name="font">
@@ -59,8 +62,8 @@
     <widget class="QLabel" name="u_lableV_c1">
      <property name="geometry">
       <rect>
-       <x>250</x>
-       <y>40</y>
+       <x>240</x>
+       <y>30</y>
        <width>41</width>
        <height>41</height>
       </rect>
@@ -78,9 +81,9 @@
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>90</y>
-       <width>231</width>
-       <height>61</height>
+       <y>80</y>
+       <width>221</width>
+       <height>51</height>
       </rect>
      </property>
      <property name="font">
@@ -104,8 +107,8 @@
     <widget class="QLabel" name="u_lableA_c1">
      <property name="geometry">
       <rect>
-       <x>250</x>
-       <y>110</y>
+       <x>240</x>
+       <y>90</y>
        <width>41</width>
        <height>41</height>
       </rect>
@@ -122,8 +125,8 @@
     <widget class="QLabel" name="u_lableW_c1">
      <property name="geometry">
       <rect>
-       <x>250</x>
-       <y>180</y>
+       <x>240</x>
+       <y>150</y>
        <width>41</width>
        <height>41</height>
       </rect>
@@ -141,9 +144,9 @@
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>160</y>
-       <width>231</width>
-       <height>61</height>
+       <y>140</y>
+       <width>221</width>
+       <height>51</height>
       </rect>
      </property>
      <property name="font">
@@ -162,6 +165,22 @@
      </property>
      <property name="intValue" stdset="0">
       <number>0</number>
+     </property>
+    </widget>
+    <widget class="QLabel" name="u_ina0Voltage_Status">
+     <property name="geometry">
+      <rect>
+       <x>250</x>
+       <y>20</y>
+       <width>21</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="../ressources.qrc">:/icons/warningYellow_24x24.png</pixmap>
      </property>
     </widget>
    </widget>
@@ -477,7 +496,7 @@ border-color: black;
     <widget class="QGroupBox" name="groupBox">
      <property name="geometry">
       <rect>
-       <x>0</x>
+       <x>10</x>
        <y>20</y>
        <width>120</width>
        <height>141</height>
@@ -499,7 +518,7 @@ border-color: black;
        <string/>
       </property>
       <property name="pixmap">
-       <pixmap resource="ressources.qrc">:/icons/led_black_32x32.png</pixmap>
+       <pixmap resource="../ressources.qrc">:/icons/led_black_32x32.png</pixmap>
       </property>
       <property name="scaledContents">
        <bool>true</bool>
@@ -515,7 +534,7 @@ border-color: black;
        </rect>
       </property>
       <property name="toolTip">
-       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sample Rate:&lt;/p&gt;&lt;p&gt;Rate   Time/Div   Display-Time &lt;/p&gt;&lt;p&gt;1s       20''             00:03:20&lt;/p&gt;&lt;p&gt;2s       40''             00:06:40&lt;/p&gt;&lt;p&gt;3s       60''             00:10:00&lt;/p&gt;&lt;p&gt;5s       100''	     00:16:40&lt;/p&gt;&lt;p&gt;10s     200''           00:33:30&lt;/p&gt;&lt;p&gt;20s     400''           01:06:20&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;only the last value is ploted&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sample Rate:&lt;/p&gt;&lt;p&gt;Rate -&amp;gt; Time/Div &lt;/p&gt;&lt;p&gt;1s -&amp;gt; 20s/Div&lt;/p&gt;&lt;p&gt;2s -&amp;gt; 40s/Div&lt;/p&gt;&lt;p&gt;5s -&amp;gt; 100's/Div&lt;/p&gt;&lt;p&gt;10s -&amp;gt; 200s/Div&lt;/p&gt;&lt;p&gt;30s -&amp;gt; 10min/Div&lt;/p&gt;&lt;p&gt;1min -&amp;gt;20min/Div&lt;/p&gt;&lt;p&gt;2min -&amp;gt;40min/Div&lt;/p&gt;&lt;p&gt;5min -&amp;gt;100min/Div&lt;/p&gt;&lt;p&gt;10min -&amp;gt;200min/Div&lt;/p&gt;&lt;p&gt;30min -&amp;gt;10h/Div&lt;/p&gt;&lt;p&gt;1h  -&amp;gt;20h/Div&lt;/p&gt;&lt;p&gt;only the last value is ploted&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
       </property>
      </widget>
      <widget class="QPushButton" name="o_clearPlot">
@@ -556,9 +575,9 @@ border-color: black;
     <property name="geometry">
      <rect>
       <x>30</x>
-      <y>260</y>
+      <y>430</y>
       <width>291</width>
-      <height>241</height>
+      <height>261</height>
      </rect>
     </property>
     <property name="title">
@@ -572,8 +591,8 @@ border-color: black;
       <rect>
        <x>10</x>
        <y>20</y>
-       <width>231</width>
-       <height>61</height>
+       <width>221</width>
+       <height>51</height>
       </rect>
      </property>
      <property name="font">
@@ -597,8 +616,8 @@ border-color: black;
     <widget class="QLabel" name="u_lableV_c1_2">
      <property name="geometry">
       <rect>
-       <x>250</x>
-       <y>40</y>
+       <x>240</x>
+       <y>30</y>
        <width>41</width>
        <height>41</height>
       </rect>
@@ -616,9 +635,9 @@ border-color: black;
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>90</y>
-       <width>231</width>
-       <height>61</height>
+       <y>80</y>
+       <width>221</width>
+       <height>51</height>
       </rect>
      </property>
      <property name="font">
@@ -642,8 +661,8 @@ border-color: black;
     <widget class="QLabel" name="u_lableA_c1_2">
      <property name="geometry">
       <rect>
-       <x>250</x>
-       <y>110</y>
+       <x>240</x>
+       <y>90</y>
        <width>41</width>
        <height>41</height>
       </rect>
@@ -660,8 +679,8 @@ border-color: black;
     <widget class="QLabel" name="u_lableW_c1_2">
      <property name="geometry">
       <rect>
-       <x>250</x>
-       <y>180</y>
+       <x>240</x>
+       <y>150</y>
        <width>41</width>
        <height>41</height>
       </rect>
@@ -679,9 +698,9 @@ border-color: black;
      <property name="geometry">
       <rect>
        <x>10</x>
-       <y>160</y>
-       <width>231</width>
-       <height>61</height>
+       <y>140</y>
+       <width>221</width>
+       <height>51</height>
       </rect>
      </property>
      <property name="font">
@@ -702,71 +721,71 @@ border-color: black;
       <number>0</number>
      </property>
     </widget>
-   </widget>
-   <widget class="QGroupBox" name="groupBox_2">
-    <property name="geometry">
-     <rect>
-      <x>30</x>
-      <y>510</y>
-      <width>141</width>
-      <height>151</height>
-     </rect>
-    </property>
-    <property name="title">
-     <string>File Logging</string>
-    </property>
-    <widget class="QPushButton" name="u_logSetUpButton">
+    <widget class="QLCDNumber" name="u_fzLcdTime">
      <property name="geometry">
       <rect>
-       <x>30</x>
-       <y>70</y>
-       <width>81</width>
-       <height>31</height>
-      </rect>
-     </property>
-     <property name="text">
-      <string>Config</string>
-     </property>
-     <property name="icon">
-      <iconset resource="ressources.qrc">
-       <normaloff>:/icons/warning.png</normaloff>:/icons/warning.png</iconset>
-     </property>
-    </widget>
-    <widget class="QPushButton" name="u_logStartButton">
-     <property name="enabled">
-      <bool>false</bool>
-     </property>
-     <property name="geometry">
-      <rect>
-       <x>30</x>
-       <y>110</y>
-       <width>81</width>
-       <height>31</height>
+       <x>10</x>
+       <y>200</y>
+       <width>221</width>
+       <height>51</height>
       </rect>
      </property>
      <property name="font">
       <font>
-       <pointsize>7</pointsize>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="lineWidth">
+      <number>2</number>
+     </property>
+     <property name="digitCount">
+      <number>6</number>
+     </property>
+     <property name="value" stdset="0">
+      <double>0.000000000000000</double>
+     </property>
+     <property name="intValue" stdset="0">
+      <number>0</number>
+     </property>
+    </widget>
+    <widget class="QLabel" name="u_lableW_c1_4">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>210</y>
+       <width>41</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>18</pointsize>
       </font>
      </property>
      <property name="text">
-      <string>Start</string>
-     </property>
-     <property name="icon">
-      <iconset resource="ressources.qrc">
-       <normaloff>:/icons/start.png</normaloff>:/icons/start.png</iconset>
-     </property>
-     <property name="iconSize">
-      <size>
-       <width>24</width>
-       <height>24</height>
-      </size>
+      <string>Min</string>
      </property>
     </widget>
+   </widget>
+   <widget class="QGroupBox" name="groupBox_2">
+    <property name="geometry">
+     <rect>
+      <x>940</x>
+      <y>620</y>
+      <width>231</width>
+      <height>71</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Logging</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+    </property>
     <widget class="MyLED" name="u_logLableLCD">
      <property name="geometry">
       <rect>
-       <x>50</x>
+       <x>10</x>
        <y>30</y>
        <width>31</width>
        <height>31</height>
@@ -776,29 +795,100 @@ border-color: black;
       <string/>
      </property>
      <property name="pixmap">
-      <pixmap resource="ressources.qrc">:/icons/led_black_32x32.png</pixmap>
+      <pixmap resource="../ressources.qrc">:/icons/led_black_32x32.png</pixmap>
      </property>
      <property name="scaledContents">
       <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>30</y>
+       <width>31</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="../ressources.qrc">:/icons/time_64x64.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="u_logTime">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>30</y>
+       <width>71</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>00:00:00</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="u_logCount">
+     <property name="geometry">
+      <rect>
+       <x>50</x>
+       <y>30</y>
+       <width>51</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string># ----</string>
+     </property>
+    </widget>
+    <widget class="Line" name="line">
+     <property name="geometry">
+      <rect>
+       <x>90</x>
+       <y>10</y>
+       <width>21</width>
+       <height>61</height>
+      </rect>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Orientation::Vertical</enum>
      </property>
     </widget>
    </widget>
    <widget class="QGroupBox" name="groupBox_3">
     <property name="geometry">
      <rect>
-      <x>190</x>
-      <y>510</y>
-      <width>131</width>
-      <height>151</height>
+      <x>1190</x>
+      <y>620</y>
+      <width>91</width>
+      <height>71</height>
      </rect>
     </property>
     <property name="title">
-     <string>Gauge</string>
+     <string>ESP Device</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
     </property>
     <widget class="MyLED" name="labelLED">
      <property name="geometry">
       <rect>
-       <x>50</x>
+       <x>30</x>
        <y>30</y>
        <width>31</width>
        <height>31</height>
@@ -808,60 +898,179 @@ border-color: black;
       <string/>
      </property>
      <property name="pixmap">
-      <pixmap resource="ressources.qrc">:/icons/led_black_32x32.png</pixmap>
+      <pixmap resource="../ressources.qrc">:/icons/led_black_32x32.png</pixmap>
      </property>
      <property name="scaledContents">
       <bool>true</bool>
      </property>
     </widget>
-    <widget class="QPushButton" name="u_connectButton">
-     <property name="enabled">
-      <bool>true</bool>
-     </property>
+   </widget>
+   <widget class="QGroupBox" name="u_groupINA_2">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>220</y>
+      <width>291</width>
+      <height>211</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>INA219- channel I</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
+    </property>
+    <widget class="QLCDNumber" name="u_ina1LcdVoltage">
      <property name="geometry">
       <rect>
-       <x>20</x>
-       <y>110</y>
-       <width>91</width>
-       <height>31</height>
+       <x>10</x>
+       <y>20</y>
+       <width>221</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="lineWidth">
+      <number>2</number>
+     </property>
+     <property name="digitCount">
+      <number>6</number>
+     </property>
+     <property name="value" stdset="0">
+      <double>0.000000000000000</double>
+     </property>
+     <property name="intValue" stdset="0">
+      <number>0</number>
+     </property>
+    </widget>
+    <widget class="QLabel" name="u_lableV_c1_3">
+     <property name="geometry">
+      <rect>
+       <x>250</x>
+       <y>40</y>
+       <width>41</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>18</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>V</string>
+     </property>
+    </widget>
+    <widget class="QLCDNumber" name="u_ina1LcdCurrent">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>80</y>
+       <width>221</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="lineWidth">
+      <number>2</number>
+     </property>
+     <property name="digitCount">
+      <number>6</number>
+     </property>
+     <property name="value" stdset="0">
+      <double>0.000000000000000</double>
+     </property>
+     <property name="intValue" stdset="0">
+      <number>0</number>
+     </property>
+    </widget>
+    <widget class="QLabel" name="u_lableA_c1_3">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>90</y>
+       <width>41</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>18</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>A</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="u_lableW_c1_3">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>160</y>
+       <width>41</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>18</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>W</string>
+     </property>
+    </widget>
+    <widget class="QLCDNumber" name="u_ina1LcdPower">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>140</y>
+       <width>221</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="lineWidth">
+      <number>2</number>
+     </property>
+     <property name="digitCount">
+      <number>6</number>
+     </property>
+     <property name="value" stdset="0">
+      <double>0.000000000000000</double>
+     </property>
+     <property name="intValue" stdset="0">
+      <number>0</number>
+     </property>
+    </widget>
+    <widget class="QLabel" name="u_ina0Voltage_Status_2">
+     <property name="geometry">
+      <rect>
+       <x>250</x>
+       <y>20</y>
+       <width>21</width>
+       <height>17</height>
       </rect>
      </property>
      <property name="text">
-      <string>Connect</string>
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap resource="../ressources.qrc">:/icons/warningYellow_24x24.png</pixmap>
      </property>
     </widget>
-   </widget>
-   <widget class="QLabel" name="u_messageText">
-    <property name="geometry">
-     <rect>
-      <x>370</x>
-      <y>630</y>
-      <width>911</width>
-      <height>31</height>
-     </rect>
-    </property>
-    <property name="frameShape">
-     <enum>QFrame::Shape::Box</enum>
-    </property>
-    <property name="text">
-     <string/>
-    </property>
-   </widget>
-   <widget class="QLabel" name="label">
-    <property name="geometry">
-     <rect>
-      <x>340</x>
-      <y>626</y>
-      <width>31</width>
-      <height>41</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string/>
-    </property>
-    <property name="pixmap">
-     <pixmap resource="ressources.qrc">:/icons/info.png</pixmap>
-    </property>
    </widget>
   </widget>
   <widget class="QMenuBar" name="menubar">
@@ -877,31 +1086,146 @@ border-color: black;
     <property name="title">
      <string>File</string>
     </property>
-    <addaction name="actionOpen"/>
-    <addaction name="actionSave"/>
     <addaction name="separator"/>
     <addaction name="actionQuit"/>
+   </widget>
+   <widget class="QMenu" name="menuHelp">
+    <property name="title">
+     <string>Help</string>
+    </property>
+    <addaction name="actionLicence"/>
     <addaction name="separator"/>
    </widget>
+   <widget class="QMenu" name="menuTools">
+    <property name="title">
+     <string>Tools</string>
+    </property>
+    <addaction name="actionConnect_ESP"/>
+    <addaction name="separator"/>
+    <addaction name="actionConfig_Logging"/>
+    <addaction name="actionStart_Logging"/>
+    <addaction name="actionStop_Logging"/>
+    <addaction name="separator"/>
+    <addaction name="actionShow_Toolbar"/>
+   </widget>
    <addaction name="menuFile"/>
+   <addaction name="menuTools"/>
+   <addaction name="menuHelp"/>
   </widget>
-  <widget class="QStatusBar" name="statusbar"/>
+  <widget class="QStatusBar" name="statusbar">
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <property name="movable">
+    <bool>false</bool>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>LeftToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="actionConnect_ESP"/>
+   <addaction name="separator"/>
+   <addaction name="actionConfig_Logging"/>
+   <addaction name="actionStart_Logging"/>
+   <addaction name="actionStop_Logging"/>
+  </widget>
   <action name="actionQuit">
+   <property name="icon">
+    <iconset theme="QIcon::ThemeIcon::DialogError"/>
+   </property>
    <property name="text">
     <string>Quit</string>
    </property>
   </action>
-  <action name="actionSave">
+  <action name="actionAbout">
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+   <property name="icon">
+    <iconset theme="dialog-information"/>
+   </property>
    <property name="text">
-    <string>Save</string>
+    <string>About</string>
    </property>
   </action>
-  <action name="actionOpen">
+  <action name="actionLicence">
    <property name="icon">
-    <iconset theme="QIcon::ThemeIcon::DocumentRevert"/>
+    <iconset theme="help-about"/>
    </property>
    <property name="text">
-    <string>Open</string>
+    <string>Licence</string>
+   </property>
+  </action>
+  <action name="actionConnect_ESP">
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+   <property name="checked">
+    <bool>false</bool>
+   </property>
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="../ressources.qrc">
+     <normaloff>:/icons/btIconOn_48x48.png</normaloff>:/icons/btIconOn_48x48.png</iconset>
+   </property>
+   <property name="text">
+    <string>Connect ESP</string>
+   </property>
+   <property name="toolTip">
+    <string>Connect to ESP-mGauge Device</string>
+   </property>
+  </action>
+  <action name="actionConfig_Logging">
+   <property name="icon">
+    <iconset resource="../ressources.qrc">
+     <normaloff>:/icons/settings.png</normaloff>:/icons/settings.png</iconset>
+   </property>
+   <property name="text">
+    <string>Config Logging</string>
+   </property>
+  </action>
+  <action name="actionStart_Logging">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="../ressources.qrc">
+     <normaloff>:/icons/start.png</normaloff>:/icons/start.png</iconset>
+   </property>
+   <property name="text">
+    <string>Start Logging</string>
+   </property>
+  </action>
+  <action name="actionStop_Logging">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="../ressources.qrc">
+     <normaloff>:/icons/stop.png</normaloff>:/icons/stop.png</iconset>
+   </property>
+   <property name="text">
+    <string>Stop Logging</string>
+   </property>
+  </action>
+  <action name="actionShow_Toolbar">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
+    <bool>true</bool>
+   </property>
+   <property name="text">
+    <string>Show Toolbar</string>
    </property>
   </action>
  </widget>
@@ -938,7 +1262,7 @@ border-color: black;
   </customwidget>
  </customwidgets>
  <resources>
-  <include location="ressources.qrc"/>
+  <include location="../ressources.qrc"/>
  </resources>
  <connections/>
 </ui>

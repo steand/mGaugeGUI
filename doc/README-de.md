@@ -17,7 +17,7 @@ Auf Basis eines ESP32-S3 realisiertes Messgerät mit 2 Funktionen
 - xy-FX35 als elektronischer Widertand
 mit einer Leistung von maximal 35W (1..25V, 0..5A)
 
-Code i, repository `mGaugESP`
+Code i, repository  [mGaugeGUI](https://github.com/steand/mGaugeESP) 
 
 
 ### GUI
@@ -27,4 +27,6 @@ Qt PC Software zum Anzeigen und Aufzeichnen der Messdaten
 - Speichern der Messwerte als *.cvs Daten.
 
 ![GUI](doc/gui.jpg)
+
+
 

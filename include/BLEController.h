@@ -31,12 +31,17 @@ public slots:
     void serviceDiscovered(const QBluetoothUuid &newService);
     void serviceScanDone();
     void characteristicChanged(const QLowEnergyCharacteristic &characteristic, const QByteArray &value);
+    void onError(QLowEnergyController::Error error);
+    void onStateChanged(QLowEnergyController::ControllerState state) ;
+
 
 signals:
     void serviceConnect();
     void deviceConnect();
     void deviceNotFound();
     void conectionLost();
+    void deviceError();
+    void deviceUnconnected();
     void espData(QByteArray value);
 
 private:

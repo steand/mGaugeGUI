@@ -50,7 +50,7 @@ private:
     const QString arrowsPNG[4] =  {"://icons/arrowYellow.png","://icons/arrowRed.png","://icons/arrowGreen.png","://icons/arrowBlue.png"};
     const QString arrowsPNGoff[4] = {"://icons/arrowGray1.png","://icons/arrowGray2.png","://icons/arrowGray3.png","://icons/arrowGray4.png"};
     const QColor chanelColor[4] = {QColor(255,255,0),QColor(255,0,0),QColor(127,255,0),QColor(135,206,255)};
-    const QString units[6]  = {"V","A","W","V","A","Ah"};
+    const QString units[9]  = {"V","A","W","V","A","W","V","A","Ah"};
 
     struct chanels_t {
         QGraphicsSimpleTextItem *minValueText;

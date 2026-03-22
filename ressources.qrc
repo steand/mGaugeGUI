@@ -19,5 +19,10 @@
         <file>icons/ok.png</file>
         <file>icons/warning.png</file>
         <file>icons/info.png</file>
+        <file>icons/warningRed_24x24.png</file>
+        <file>icons/warningYellow_24x24.png</file>
+        <file>icons/btIconOff_48x48.png</file>
+        <file>icons/btIconOn_48x48.png</file>
+        <file>icons/time_64x64.png</file>
     </qresource>
 </RCC>

@@ -14,7 +14,7 @@
    <string>Output Settings</string>
   </property>
   <property name="windowIcon">
-   <iconset resource="ressources.qrc">
+   <iconset resource="../ressources.qrc">
     <normaloff>:/icons/settings.png</normaloff>:/icons/settings.png</iconset>
   </property>
   <widget class="QGroupBox" name="groupBox">
@@ -22,62 +22,62 @@
     <rect>
      <x>10</x>
      <y>20</y>
-     <width>111</width>
+     <width>171</width>
      <height>141</height>
     </rect>
    </property>
    <property name="title">
-    <string>INA219 Logging</string>
+    <string>Logging</string>
    </property>
-   <widget class="QCheckBox" name="l_inaVoltageCheckBox">
+   <widget class="QCheckBox" name="l_ina0CheckBox">
     <property name="geometry">
      <rect>
       <x>10</x>
       <y>50</y>
-      <width>81</width>
+      <width>131</width>
       <height>22</height>
      </rect>
     </property>
     <property name="text">
-     <string>Voltage</string>
+     <string>Log INA219-0</string>
     </property>
     <property name="checked">
      <bool>true</bool>
     </property>
    </widget>
-   <widget class="QCheckBox" name="l_inaCurrentCheckBox">
+   <widget class="QCheckBox" name="l_ina1CheckBox">
     <property name="geometry">
      <rect>
       <x>10</x>
       <y>71</y>
-      <width>81</width>
+      <width>121</width>
       <height>21</height>
      </rect>
     </property>
     <property name="text">
-     <string>Current</string>
+     <string>Log INA219-1</string>
     </property>
     <property name="checked">
      <bool>true</bool>
     </property>
    </widget>
-   <widget class="QCheckBox" name="l_inaPowerCheckBox">
+   <widget class="QCheckBox" name="l_fzCheckBox">
     <property name="geometry">
      <rect>
       <x>10</x>
       <y>90</y>
-      <width>81</width>
+      <width>121</width>
       <height>22</height>
      </rect>
     </property>
     <property name="text">
-     <string>Power</string>
+     <string>Log FZ35</string>
     </property>
     <property name="checked">
      <bool>true</bool>
     </property>
    </widget>
-   <widget class="QCheckBox" name="l_inaCheckAll">
+   <widget class="QCheckBox" name="l_CheckAll">
     <property name="geometry">
      <rect>
       <x>10</x>
@@ -87,7 +87,7 @@
      </rect>
     </property>
     <property name="text">
-     <string>All</string>
+     <string>Log All</string>
     </property>
     <property name="checked">
      <bool>true</bool>
@@ -98,113 +98,7 @@
      <rect>
       <x>0</x>
       <y>40</y>
-      <width>111</width>
-      <height>16</height>
-     </rect>
-    </property>
-    <property name="orientation">
-     <enum>Qt::Orientation::Horizontal</enum>
-    </property>
-   </widget>
-  </widget>
-  <widget class="QGroupBox" name="groupBox_2">
-   <property name="geometry">
-    <rect>
-     <x>130</x>
-     <y>20</y>
-     <width>111</width>
-     <height>141</height>
-    </rect>
-   </property>
-   <property name="title">
-    <string>FZ35 Logging</string>
-   </property>
-   <widget class="QCheckBox" name="l_fxVoltageCheckbox">
-    <property name="geometry">
-     <rect>
-      <x>10</x>
-      <y>50</y>
-      <width>81</width>
-      <height>22</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>Voltage</string>
-    </property>
-    <property name="checked">
-     <bool>true</bool>
-    </property>
-   </widget>
-   <widget class="QCheckBox" name="l_fxCurrentCheckBox">
-    <property name="geometry">
-     <rect>
-      <x>10</x>
-      <y>70</y>
-      <width>81</width>
-      <height>22</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>Current</string>
-    </property>
-    <property name="checked">
-     <bool>true</bool>
-    </property>
-   </widget>
-   <widget class="QCheckBox" name="l_fxCapacityCheckBox">
-    <property name="geometry">
-     <rect>
-      <x>10</x>
-      <y>90</y>
-      <width>81</width>
-      <height>22</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>Capacity</string>
-    </property>
-    <property name="checked">
-     <bool>true</bool>
-    </property>
-   </widget>
-   <widget class="QCheckBox" name="l_fxTimeCheckBox">
-    <property name="geometry">
-     <rect>
-      <x>10</x>
-      <y>110</y>
-      <width>81</width>
-      <height>22</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>Time</string>
-    </property>
-    <property name="checked">
-     <bool>true</bool>
-    </property>
-   </widget>
-   <widget class="QCheckBox" name="l_fxCheckAll">
-    <property name="geometry">
-     <rect>
-      <x>10</x>
-      <y>20</y>
-      <width>81</width>
-      <height>22</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>All</string>
-    </property>
-    <property name="checked">
-     <bool>true</bool>
-    </property>
-   </widget>
-   <widget class="Line" name="line_2">
-    <property name="geometry">
-     <rect>
-      <x>0</x>
-      <y>40</y>
-      <width>111</width>
+      <width>171</width>
       <height>16</height>
      </rect>
     </property>
@@ -238,7 +132,7 @@
    <property name="title">
     <string>Float comma</string>
    </property>
-   <widget class="QRadioButton" name="radioButton">
+   <widget class="QRadioButton" name="l_radioButtonComma">
     <property name="geometry">
      <rect>
       <x>10</x>
@@ -260,7 +154,7 @@
      <bool>true</bool>
     </property>
    </widget>
-   <widget class="QRadioButton" name="radioButton_2">
+   <widget class="QRadioButton" name="l_radioButtonDot">
     <property name="geometry">
      <rect>
       <x>120</x>
@@ -350,10 +244,10 @@
      <enum>QFrame::Shape::StyledPanel</enum>
     </property>
     <property name="text">
-     <string>&lt;die&gt;</string>
+     <string>&lt;dir&gt;</string>
     </property>
    </widget>
-   <widget class="QPushButton" name="pushButton">
+   <widget class="QPushButton" name="l_fileRemovePushButton">
     <property name="geometry">
      <rect>
       <x>350</x>
@@ -396,8 +290,8 @@
   <widget class="QLabel" name="label">
    <property name="geometry">
     <rect>
-     <x>290</x>
-     <y>50</y>
+     <x>280</x>
+     <y>60</y>
      <width>71</width>
      <height>71</height>
     </rect>
@@ -409,7 +303,7 @@
     <string/>
    </property>
    <property name="pixmap">
-    <pixmap resource="ressources.qrc">:/icons/settings.png</pixmap>
+    <pixmap resource="../ressources.qrc">:/icons/settings.png</pixmap>
    </property>
   </widget>
   <widget class="QDialogButtonBox" name="l_buttonBox">
@@ -434,7 +328,7 @@
   </customwidget>
  </customwidgets>
  <resources>
-  <include location="ressources.qrc"/>
+  <include location="../ressources.qrc"/>
  </resources>
  <connections/>
 </ui>

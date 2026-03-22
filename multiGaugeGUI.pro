@@ -21,12 +21,12 @@ SOURCES += \
     src/MyLCDnumber.cpp \
     src/MyLED.cpp \
     src/MyOszi.cpp \
-    src/TestFile.cpp \
     src/logwindow.cpp \
     src/main.cpp \
     src/mainwindow.cpp
 
 HEADERS += \
+    include/APIData.h \
     include/BLEController.h \
     include/Dispatcher.h \
     include/MyComboDiv.h \
@@ -51,6 +51,7 @@ else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
 
 RESOURCES += \
+    form/ressources.qrc \
     ressources.qrc
 
 DISTFILES += \
@@ -65,6 +66,8 @@ DISTFILES += \
     icons/arrowGreen.png \
     icons/arrowRed.png \
     icons/arrowYellow.png \
+    icons/btIconOff_48x48.png \
+    icons/btIconOn_48x48.png \
     icons/info.png \
     icons/led_black_32x32.png \
     icons/led_green_32x32.png \

@@ -15,7 +15,7 @@ MyComboOffset::MyComboOffset(QWidget *parent)
     addItem("Pos-2");
     addItem("Pos-1");
     addItem("Bottem");
-    setCurrentIndex(10);
+    setCurrentIndex(9);
     for (int i=0;i<11;i++) {
         setItemData(i, Qt::AlignCenter, Qt::TextAlignmentRole);
     }

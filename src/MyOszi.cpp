@@ -160,6 +160,9 @@ void MyOszi::clearAll()
 {
     for (int i=0;i<4;i++) clear(i);
     timePos = 0;
+    shifting = false;
+    sampleCount = 0;
+
 }
 
 

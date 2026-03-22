@@ -41,6 +41,8 @@ void BLEController::deviceDiscovered(const QBluetoothDeviceInfo &device)
         connect(controller, &QLowEnergyController::disconnected, this, &BLEController::deviceDisconnected);
         connect(controller, &QLowEnergyController::serviceDiscovered, this, &BLEController::serviceDiscovered);
         connect(controller, &QLowEnergyController::discoveryFinished, this, &BLEController::serviceScanDone);
+        connect(controller, &QLowEnergyController::errorOccurred, this, &BLEController::onError);
+        connect(controller, &QLowEnergyController::stateChanged, this, &BLEController::onStateChanged);
 
         controller->connectToDevice();
     }
@@ -136,5 +138,43 @@ void BLEController::characteristicChanged(const QLowEnergyCharacteristic &charac
 {
     if (characteristic.uuid() == QBluetoothUuid(CHARACTERISTIC_UUID)) {
         emit espData(value);
+    }
+}
+
+void BLEController::onError(QLowEnergyController::Error error)
+{
+    qCritical() << "Controller Error:" << error
+                << "Reason:" << controller->errorString();
+}
+
+void BLEController::onStateChanged(QLowEnergyController::ControllerState state)
+{
+    switch (state) {
+    case QLowEnergyController::ConnectedState:
+        qDebug() << "State Changed: Connected! ";
+        // Start the next step: Service Discovery
+        // controller->discoverServices();
+        break;
+
+    case QLowEnergyController::UnconnectedState:
+        qDebug() << "State Changed: Unconnected.";
+        // This covers the onDisconnected() case as well
+        // You can initiate a reconnect here if desired
+        emit deviceUnconnected();
+        break;
+
+    case QLowEnergyController::ConnectingState:
+        qDebug() << "State Changed: Connecting...";
+        break;
+
+    case QLowEnergyController::DiscoveringState:
+        qDebug() << "State Changed: Discovering Services...";
+        break;
+
+    // ... and other states like DiscoveredState, ClosingState
+
+    default:
+        // Handle other states
+        break;
     }
 }

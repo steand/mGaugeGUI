@@ -7,6 +7,7 @@
 #include "BLEController.h"
 #include "Dispatcher.h"
 #include "logwindow.h"
+#include <QDialog>
 
 
 QT_BEGIN_NAMESPACE
@@ -28,13 +29,13 @@ public:
     void processTimeout(const QString &s);
     void activateRunButton();
 
-
 private slots:
     // BLEControler!
     void serviceConnect();
     void deviceConnect();
     void deviceNotFound();
     void conectionLost();
+    void onUnconnected();
 
 
     void on_u_connectButton_clicked();
@@ -72,10 +73,24 @@ private slots:
 
      void on_o_reset_clicked();
 
-     void on_u_logStartButton_clicked();
+     void logReady(bool raedy);
+     void logCounter(int counter, int time);
 
-     void logReady(bool reday);
-     void logFlash();
+     void on_actionAbout_triggered();
+
+     void on_actionLicence_triggered();
+
+     void on_actionQuit_triggered();
+
+     void on_actionStart_Logging_triggered();
+
+     void on_actionConfig_Logging_triggered();
+
+     void on_actionStop_Logging_triggered();
+
+     void on_actionConnect_ESP_triggered();
+
+     void on_actionShow_Toolbar_triggered(bool checked);
 
  signals:
      void startLogging();
@@ -91,5 +106,9 @@ private slots:
     int plotSource[4]  = {0,0,0,0};
     bool selectSource(int source, int chanel);
     void msgWarning(QString msg);
+
+protected:
+    void closeEvent(QCloseEvent *event) override;
+
 };
 #endif // MAINWINDOW_H

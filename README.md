@@ -24,7 +24,7 @@ Measuring device with 2 functions, based on an ESP32-S3
 - xy-FX35 as an electronic resistor
 with a maximum power rating of 35W (1-25V, 0-5A)
 
-Code i, repository `mGaugESP`
+Code i, repository  [mGaugeGUI](https://github.com/steand/mGaugeESP) 
 
 ### GUI
 Qt PC software for displaying and recording measurement data
